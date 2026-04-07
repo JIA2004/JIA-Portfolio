@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "skills": "Skills",
+    "experience": "Experiencia",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Juan Ignacio Aguirre",
+    "tagline": "Backend Developer. Results First.",
+    "cta": "Ver proyectos",
+    "scrollHint": "Scroll para ver más"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "subtitle": "Construyendo soluciones backend escalables",
+    "description": "Estudiante de 4.° año de Ingeniería en Informática especializado en desarrollo backend y APIs REST. Apasionado por Java con Spring Boot, Python y React. Ganador del Hackathon Acindar ArcelorMittal 2022 con una solución de accesibilidad digital.",
+    "stats": {
+      "years": "Años en desarrollo",
+      "projects": "Proyectos completados",
+      "technologies": "Tecnologías"
+    },
+    "highlights": {
+      "highlight1": "Backend con Java Spring Boot y APIs REST escalables",
+      "highlight2": "Ganador Hackathon Acindar ArcelorMittal 2022",
+      "highlight3": "Trabajo en equipo con metodologías ágiles y Git"
+    }
+  },
+  "projects": {
+    "title": "Proyectos",
+    "subtitle": "Trabajo que demuestra resultados",
+    "viewMore": "Ver más",
+    "stack": "Stack",
+    "impact": "Impacto"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Tecnologías que domino",
+    "years": "años"
+  },
+  "experience": {
+    "title": "Experiencia",
+    "subtitle": "Mi camino profesional"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "¿Trabajamos juntos?",
+    "description": "Estoy siempre abierto a nuevas oportunidades, ya sea como freelancer, pasante de ingeniería o posición full-time.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadCV": "Descargar CV",
+    "cvSpanish": "CV en Español",
+    "cvEnglish": "CV en Inglés"
+  },
+  "footer": {
+    "tagline": "Full-Stack Developer. Results First.",
+    "rights": "Todos los derechos reservados",
+    "madeWith": "Hecho con dedicación"
+  }
+}

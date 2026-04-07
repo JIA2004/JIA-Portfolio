@@ -1,0 +1,63 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Juan Ignacio Aguirre",
+    "tagline": "Backend Developer. Results First.",
+    "cta": "View projects",
+    "scrollHint": "Scroll to see more"
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "Building scalable backend solutions",
+    "description": "4th year Computer Engineering student specialized in backend development and REST APIs. Passionate about Java with Spring Boot, Python, and React. Winner of Hackathon Acindar ArcelorMittal 2022 with a digital accessibility solution.",
+    "stats": {
+      "years": "Years in development",
+      "projects": "Completed projects",
+      "technologies": "Technologies"
+    },
+    "highlights": {
+      "highlight1": "Backend with Java Spring Boot and scalable REST APIs",
+      "highlight2": "Winner of Hackathon Acindar ArcelorMittal 2022",
+      "highlight3": "Team collaboration with agile methodologies and Git"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Work that demonstrates results",
+    "viewMore": "View more",
+    "stack": "Stack",
+    "impact": "Impact"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Technologies I master",
+    "years": "years"
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's work together?",
+    "description": "I'm always open to new opportunities, whether as a freelancer, engineering intern, or full-time position.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadCV": "Download CV",
+    "cvSpanish": "Spanish CV",
+    "cvEnglish": "English CV"
+  },
+  "footer": {
+    "tagline": "Full-Stack Developer. Results First.",
+    "rights": "All rights reserved",
+    "madeWith": "Made with dedication"
+  }
+}

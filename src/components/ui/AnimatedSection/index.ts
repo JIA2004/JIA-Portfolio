@@ -1,0 +1,1 @@
+export { AnimatedSection, type AnimatedSectionProps, type AnimationType } from './AnimatedSection';

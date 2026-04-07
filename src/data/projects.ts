@@ -1,0 +1,47 @@
+import type { Project } from '../types';
+
+export const projects: Project[] = [
+  {
+    id: 'ecommerce',
+    title: 'Plataforma E-Commerce Full-Stack',
+    titleEn: 'Full-Stack E-Commerce Platform',
+    description: 'Plataforma de e-commerce desarrollada en equipo de 4 personas. Implementé el backend completo con autenticación JWT, gestión de productos y operaciones del carrito.',
+    descriptionEn: 'E-commerce platform developed in a team of 4. I implemented the complete backend with JWT authentication, product management, and cart operations.',
+    stack: ['React', 'Spring Boot', 'PostgreSQL', 'JWT'],
+    impact: 'Backend completo entregado en el semestre académico. Más de 6 endpoints REST diseñados y validados con Postman.',
+    impactEn: 'Complete backend delivered within the academic semester. 6+ REST endpoints designed and validated with Postman.',
+  },
+  {
+    id: 'carpooling',
+    title: 'App de Carpooling Universitario',
+    titleEn: 'University Carpooling App',
+    description: 'Aplicación web para ayudar a estudiantes universitarios a coordinar viajes compartidos al campus. Responsable del diseño completo del flujo de usuario.',
+    descriptionEn: 'Web application to help university students coordinate shared rides to campus. Responsible for the complete user flow design.',
+    stack: ['JavaScript', 'HTML', 'CSS', 'APIs REST'],
+    impact: 'Diseño UX completo desde registro hasta coordinación de viajes. Algoritmo de emparejamiento por zona y horario.',
+    impactEn: 'Complete UX design from registration to ride coordination. Route matching algorithm by zone and schedule.',
+  },
+  {
+    id: 'oldlearn',
+    title: 'OldLearn',
+    titleEn: 'OldLearn',
+    description: 'Aplicación educativa para adultos mayores que no están familiarizados con la tecnología. Interfaz intuitiva para trámites y necesidades básicas.',
+    descriptionEn: 'Educational app for elderly people unfamiliar with technology. Intuitive interface for basic tasks and needs.',
+    stack: [],
+    impact: 'Ganadora del Hackathon Acindar ArcelorMittal 2022. Más de 1.400 estudiantes competidores de todo el país.',
+    impactEn: 'Winner of Hackathon Acindar ArcelorMittal 2022. Over 1,400 competing students from across the country.',
+    verificationUrl: 'https://diarioelnorte.com.ar/finalizo-la-quinta-edicion-del-hackaton/',
+    verificationLabel: 'Ver nota de prensa',
+    verificationLabelEn: 'View press release',
+  },
+  {
+    id: 'personal',
+    title: 'Proyectos Personales',
+    titleEn: 'Personal Projects',
+    description: 'Tracker de portafolio de inversiones en Python y flujos de automatización para gestión personal y académica.',
+    descriptionEn: 'Python investment portfolio tracker and automation workflows for personal and academic management.',
+    stack: ['Python', 'Pandas', 'APIs REST', 'n8n', 'Make'],
+    impact: 'Automatización de análisis financiero y gestión de tareas. Consumiendo datos de APIs externas.',
+    impactEn: 'Financial analysis automation and task management. Consuming data from external APIs.',
+  },
+];
